@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Rohit-1301">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=%3E+building+LLM+agents+that+ship+to+production;%3E+React+%E2%80%A2+FastAPI+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;%3E+RAG%2C+vector+search+%26+LLM+evaluation;%3E+SIH+2024+Grand+Finalist+%E2%80%A2+Azure+AI+Certified" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=%3E+building+full-stack+products+%26+AI+agents;%3E+React+%E2%80%A2+FastAPI+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;%3E+RAG%2C+vector+search+%26+LLM+evaluation;%3E+SIH+2024+Grand+Finalist+%E2%80%A2+Azure+AI+Certified" alt="Typing intro" />
   </a>
 </p>
 
@@ -35,7 +35,8 @@
   I work across <b>React</b>, <b>FastAPI</b>, <b>Node.js</b> and <b>PostgreSQL</b>, and I build <b>LLM agents</b> that automate real business workflows.
 </p>
 
-- 🔭 Currently building an **agentic AI assistant** for an enterprise **Contract Lifecycle Management** platform at **Legatio**
+- 🔭 Working as a **Full Stack Developer** at **Legatio**, building contract workflows from draft to e-signing
+- 🤖 Developing an **internal AI agent** for emails, reminders and meeting scheduling
 - 🧠 Deep into **RAG**, **vector search** (pgvector, FAISS) and **LLM evaluation**
 - 🏆 **Smart India Hackathon 2024 Grand Finalist** among 1,300+ teams
 - ☁️ **Microsoft Certified:** Azure AI Apps & Agents Developer Associate
@@ -52,20 +53,20 @@
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/Oct_2026_–_Present-22d3ee?style=flat-square&labelColor=0f172a" /><br/>
       <h3>Legatio</h3>
-      <i>Software Engineering Intern · Full Stack & AI</i>
+      <i>Full Stack Developer</i>
       <br/><br/>
-      ▸ Built <b>3+ modules</b> & <b>15+ REST APIs</b> for an enterprise CLM web app, from PostgreSQL schemas to React UIs<br/>
-      ▸ Shipped an <b>LLM agent with tool calling</b> that automates multi-step workflows, from prototype to production<br/>
-      ▸ Tuned prompts & context through edge-case testing and business-user feedback
+      ▸ Implementing end-to-end <b>document workflows</b> on Legatio's <b>CLM platform</b>, from <b>draft → review → dispatch → verification → multi-party e-signing</b>, across the React frontend and Express + PostgreSQL backend<br/>
+      ▸ Working on <b>Trayambic Advisory</b>'s website and <b>DPDP Act compliance toolkit</b> (readiness scorecard & gap assessment), deployed on <b>GCP</b> with Docker & GitHub Actions CI/CD<br/>
+      ▸ Building an <b>internal AI agent</b> <i>(in development)</i> that handles in-house emails, reminders and meeting scheduling for the team
       <br/><br/>
-      <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,py,postgres,redis,docker,gcp&theme=dark" height="30" />
+      <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,py,postgres,redis,docker,gcp,githubactions&theme=dark" height="30" />
     </td>
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/Nov_2025_–_Jan_2026-0891b2?style=flat-square&labelColor=0f172a" /><br/>
       <h3>DreamVentz <sub>(EpicGenz Ventures)</sub></h3>
       <i>Software Engineering Intern · Full Stack</i>
       <br/><br/>
-      ▸ Cut <b>API & SQL query latency by 30%</b> by profiling a live multi-service production system<br/>
+      ▸ Cut <b>API & database query latency by 30%</b> by profiling a live multi-service production system<br/>
       ▸ Shipped <b>10+ features & internal tools</b> on Docker with validation, error handling and tests
       <br/><br/><br/>
       <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,docker,linux,git&theme=dark" height="30" />
