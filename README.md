@@ -58,7 +58,7 @@
       ▸ Shipped an <b>LLM agent with tool calling</b> that automates multi-step workflows, from prototype to production<br/>
       ▸ Tuned prompts & context through edge-case testing and business-user feedback
       <br/><br/>
-      <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres&theme=dark" height="30" />
+      <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,py,postgres,redis,docker,gcp&theme=dark" height="30" />
     </td>
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/Nov_2025_–_Jan_2026-0891b2?style=flat-square&labelColor=0f172a" /><br/>
@@ -83,7 +83,7 @@
     <td colspan="2" valign="top">
       <h3 align="center"><a href="https://github.com/Rohit-1301/Sb-project-Career2.0">🎯 CareerSaathi 2.0 · AI Career Platform</a></h3>
       <p align="center">
-        Upload a PDF/DOCX resume → <b>Gemini</b> extracts your skills → <b>Sentence Transformers + pgvector</b> match you against <b>10,000+ jobs in under 300 ms</b>.<br/>
+        Upload a PDF/DOCX resume → an <b>LLM</b> extracts your skills → <b>Sentence Transformers + pgvector</b> match you against <b>10,000+ jobs in under 300 ms</b>.<br/>
         Answers are grounded in real job data with <b>RAG</b>, and an automated <b>LLM evaluation suite cut errors by 60%</b>.
       </p>
       <p align="center">
@@ -91,7 +91,6 @@
         <img src="https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=009688" />
         <img src="https://img.shields.io/badge/PostgreSQL_+_pgvector-0f172a?style=flat-square&logo=postgresql&logoColor=4169E1" />
         <img src="https://img.shields.io/badge/LangChain-0f172a?style=flat-square&logo=langchain&logoColor=white" />
-        <img src="https://img.shields.io/badge/Gemini-0f172a?style=flat-square&logo=googlegemini&logoColor=8E75B2" />
         <img src="https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=2496ED" />
       </p>
     </td>
@@ -131,7 +130,7 @@
 | **Languages** | <img src="https://skillicons.dev/icons?i=py,ts,js,java,html,css&theme=dark" height="40" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" height="40" /> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,express&theme=dark" height="40" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,supabase&theme=dark" height="40" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,redis,mysql,mongodb,sqlite,supabase&theme=dark" height="40" /> |
 | **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=docker,linux,azure,gcp,git,github,postman&theme=dark" height="40" /> |
 | **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" height="40" /> &nbsp; <img src="https://img.shields.io/badge/LangChain-0f172a?style=for-the-badge&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-0f172a?style=for-the-badge&logo=databricks&logoColor=22d3ee" /> <img src="https://img.shields.io/badge/Hugging_Face-0f172a?style=for-the-badge&logo=huggingface&logoColor=FFD21E" /> |
 
