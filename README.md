@@ -68,7 +68,7 @@
       ▸ Cut <b>API & SQL query latency by 30%</b> by profiling a live multi-service production system<br/>
       ▸ Shipped <b>10+ features & internal tools</b> on Docker with validation, error handling and tests
       <br/><br/><br/>
-      <img src="https://skillicons.dev/icons?i=py,docker,mysql,linux,git&theme=dark" height="30" />
+      <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,docker,linux,git&theme=dark" height="30" />
     </td>
   </tr>
 </table>
